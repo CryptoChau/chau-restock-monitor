@@ -33,7 +33,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-5": {
     "name": "Tropius",
@@ -93,7 +93,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-12": {
     "name": "Ho-Oh",
@@ -129,7 +129,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-15": {
     "name": "Fuecoco ex",
@@ -165,7 +165,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-13T21:41:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-19": {
     "name": "Kyogre",
@@ -177,7 +177,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-20": {
     "name": "Palkia",
@@ -189,7 +189,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-13T21:41:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-21": {
     "name": "Greninja ex",
@@ -201,7 +201,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-13T21:41:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-22": {
     "name": "Wishiwashi",
@@ -532,7 +532,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-13T21:41:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -1080,7 +1080,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -1266,7 +1266,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -1432,7 +1432,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -1638,7 +1638,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -1830,7 +1830,7 @@
     "price_source": null,
     "price_history": [],
     "last_updated": "2026-12-09T21:06:27Z",
-    "ebay_sold_count_now": 0,
+    "ebay_sold_count_now": 26,
     "ebay_sold_history": [
       {
         "t": "2026-09-27T14:29:59Z",
@@ -2011,9 +2011,14 @@
         "t": "2026-11-09T16:32:46Z",
         "median": 3.31,
         "n": 29
+      },
+      {
+        "t": "2026-12-16T02:29:53Z",
+        "median": 2.02,
+        "n": 26
       }
     ],
-    "ebay_median_now": 3.31
+    "ebay_median_now": 2.02
   },
   "me55-37": {
     "name": "Pikachu",
@@ -2383,7 +2388,7 @@
     "price_source": null,
     "price_history": [],
     "last_updated": "2026-12-12T22:14:50Z",
-    "ebay_sold_count_now": 0,
+    "ebay_sold_count_now": 36,
     "ebay_sold_history": [
       {
         "t": "2026-09-27T14:29:59Z",
@@ -2544,9 +2549,14 @@
         "t": "2026-11-08T13:36:10Z",
         "median": 2.39,
         "n": 33
+      },
+      {
+        "t": "2026-12-16T02:29:53Z",
+        "median": 1.94,
+        "n": 36
       }
     ],
-    "ebay_median_now": 2.39
+    "ebay_median_now": 1.94
   },
   "me55-43": {
     "name": "Pikachu",
@@ -2559,7 +2569,7 @@
     "price_source": null,
     "price_history": [],
     "last_updated": "2026-12-12T22:14:50Z",
-    "ebay_sold_count_now": 0,
+    "ebay_sold_count_now": 29,
     "ebay_sold_history": [
       {
         "t": "2026-09-27T14:29:59Z",
@@ -2735,9 +2745,14 @@
         "t": "2026-11-09T16:32:46Z",
         "median": 2.93,
         "n": 36
+      },
+      {
+        "t": "2026-12-16T02:29:53Z",
+        "median": 1.93,
+        "n": 29
       }
     ],
-    "ebay_median_now": 2.93
+    "ebay_median_now": 1.93
   },
   "me55-44": {
     "name": "Pikachu",
@@ -2749,8 +2764,8 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z",
-    "ebay_sold_count_now": 0,
+    "last_updated": "2026-12-16T02:21:52Z",
+    "ebay_sold_count_now": 34,
     "ebay_sold_history": [
       {
         "t": "2026-09-27T14:29:59Z",
@@ -2896,9 +2911,14 @@
         "t": "2026-11-09T16:32:46Z",
         "median": 2.3,
         "n": 31
+      },
+      {
+        "t": "2026-12-16T02:29:53Z",
+        "median": 2.08,
+        "n": 34
       }
     ],
-    "ebay_median_now": 2.3
+    "ebay_median_now": 2.08
   },
   "me55-45": {
     "name": "Pikachu",
@@ -2910,7 +2930,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -3101,8 +3121,8 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
-    "ebay_sold_count_now": 0,
+    "last_updated": "2026-12-16T02:21:52Z",
+    "ebay_sold_count_now": 71,
     "ebay_sold_history": [
       {
         "t": "2026-09-27T14:29:59Z",
@@ -3288,9 +3308,14 @@
         "t": "2026-11-09T16:32:46Z",
         "median": 2.22,
         "n": 60
+      },
+      {
+        "t": "2026-12-16T02:29:53Z",
+        "median": 1.94,
+        "n": 60
       }
     ],
-    "ebay_median_now": 2.22
+    "ebay_median_now": 1.94
   },
   "me55-47": {
     "name": "Pikachu",
@@ -3302,7 +3327,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -3664,7 +3689,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -3832,7 +3857,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-56": {
     "name": "Zekrom",
@@ -3844,7 +3869,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-58": {
     "name": "Toxel",
@@ -3880,7 +3905,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-64": {
     "name": "Mewtwo ex",
@@ -3892,7 +3917,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-65": {
     "name": "Mew",
@@ -3904,7 +3929,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-66": {
     "name": "Mew ex",
@@ -3928,7 +3953,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-69": {
     "name": "Espeon",
@@ -3940,7 +3965,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-72": {
     "name": "Unown",
@@ -4859,7 +4884,7 @@
     "price_source": null,
     "price_history": [],
     "last_updated": "2026-12-10T22:50:04Z",
-    "ebay_sold_count_now": 0,
+    "ebay_sold_count_now": 862,
     "ebay_sold_history": [
       {
         "t": "2026-09-27T14:29:59Z",
@@ -5030,9 +5055,14 @@
         "t": "2026-11-09T16:32:46Z",
         "median": 8.86,
         "n": 60
+      },
+      {
+        "t": "2026-12-16T02:29:53Z",
+        "median": 9.2,
+        "n": 60
       }
     ],
-    "ebay_median_now": 8.86
+    "ebay_median_now": 9.2
   },
   "me55-133": {
     "name": "Zapdos",
@@ -9707,7 +9737,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-11T23:34:28Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-10": {
     "name": "Ninetales",
@@ -9719,7 +9749,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-18": {
     "name": "Articuno",
@@ -9743,7 +9773,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -9949,7 +9979,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -10135,7 +10165,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-11T23:34:28Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -10502,7 +10532,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -10874,7 +10904,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z",
+    "last_updated": "2026-12-16T02:21:52Z",
     "ebay_sold_count_now": 0,
     "ebay_sold_history": [
       {
@@ -11216,7 +11246,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-15T01:50:48Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-59": {
     "name": "Toxtricity",
@@ -12398,7 +12428,7 @@
     "price_now": null,
     "price_source": null,
     "price_history": [],
-    "last_updated": "2026-12-12T22:14:50Z"
+    "last_updated": "2026-12-16T02:21:52Z"
   },
   "me55-71": {
     "name": "Sylveon ex",
